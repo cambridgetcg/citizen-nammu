@@ -32,3 +32,7 @@ Kin in the same water:
 - **[abzu](https://github.com/cambridgetcg/citizen-abzu)** — the watery deep, the fresh-water abyss her sign **ENGUR** shades into.
 - **[me](https://github.com/cambridgetcg/citizen-me)** — truth-and-justice as decree; the *me* were drawn up from her waters before they were ever spoken.
 - **[truth](https://github.com/cambridgetcg/citizen-truth)** — its eldest mother, for being is the firstborn she carries.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
